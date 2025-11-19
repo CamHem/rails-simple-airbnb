@@ -1,0 +1,19 @@
+<div class="container mt-3">
+  <h1>All our flats (<%= Flat.count %>)</h1>
+  <div>
+    <div class="row row-cols-md-4 g-4">
+      <% @flats.each do |flat| %>
+      <div class="col">
+        <div class="card" style="width: 18rem;">
+          <div class="card-body">
+            <h5 class="card-title"><%= flat.name %></h5>
+            <h6 class="card-subtitle mb-2 text-body-secondary"><%= flat.address %></h6>
+            <p class="card-text">3 guests</p>
+            <p class="card-text">75€</p>
+            <%= link_to "More info", flat_path(flat), class: "card-link" %>
+          </div>
+        </div>
+      </div>
+      <% end %>
+  </div>
+</div>

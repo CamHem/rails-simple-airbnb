@@ -1,0 +1,19 @@
+<div class="container mt-5 d-flex flex-column justify-content-center align-items-center">
+  <div class="row col-4">
+    <h2>Add a new flat</h2>
+    <div>
+      <%= simple_form_for @flat do |f| %>
+      <%= f.input :name %>
+      <%= f.input :address %>
+      <%= f.input :description %>
+      <%= f.input :number_of_guests %>
+      <%= f.input :price_per_night %>
+      <%= f.submit "Create flat", class: "btn btn-primary" %>
+      <%= link_to "Cancel", flats_path, class: "btn btn-danger ms-2" %>
+
+      <%# <%= f.button "Cancel" %>
+      <% end %>
+    </div>
+  </div>
+
+</div>
